@@ -37,11 +37,15 @@ const slides = [
           <div className="flex justify-center gap-8">
             <div className="flex items-center gap-2">
               <Users className="w-5 h-5 text-primary" />
-              <span className="text-lg">Member 1</span>
+              <span className="text-lg">Atikur Rahman</span>
             </div>
             <div className="flex items-center gap-2">
               <Users className="w-5 h-5 text-primary" />
-              <span className="text-lg">Member 2</span>
+              <span className="text-lg">Shanta Islam</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Users className="w-5 h-5 text-primary" />
+              <span className="text-lg">Raysha Rahman</span>
             </div>
           </div>
         </div>
@@ -476,84 +480,9 @@ const slides = [
       </div>
     ),
   },
+  
   {
     id: 8,
-    title: "Team Contributions",
-    subtitle: "Collaborative Development Approach",
-    content: (
-      <div className="space-y-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-primary" />
-                Member 1 Contributions
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <ul className="space-y-2 text-sm">
-                <li>• Machine Learning Model Development</li>
-                <li>• Data Preprocessing & Feature Engineering</li>
-                <li>• Random Forest Implementation</li>
-                <li>• Model Performance Evaluation</li>
-                <li>• SHAP Analysis Integration</li>
-                <li>• Python Backend Development</li>
-              </ul>
-            </CardContent>
-          </Card>
-          <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-primary" />
-                Member 2 Contributions
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <ul className="space-y-2 text-sm">
-                <li>• Web Application Development</li>
-                <li>• User Interface Design</li>
-                <li>• API Integration & Backend</li>
-                <li>• Data Visualization Components</li>
-                <li>• LIME Explainability Features</li>
-                <li>• Frontend Architecture</li>
-              </ul>
-            </CardContent>
-          </Card>
-        </div>
-        <div className="bg-accent/10 p-6 rounded-lg">
-          <h3 className="text-lg font-semibold mb-4">Collaborative Workflow</h3>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center mx-auto mb-2">
-                <span className="text-primary-foreground font-bold">1</span>
-              </div>
-              <div className="text-sm font-medium">Research & Planning</div>
-            </div>
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center mx-auto mb-2">
-                <span className="text-primary-foreground font-bold">2</span>
-              </div>
-              <div className="text-sm font-medium">Parallel Development</div>
-            </div>
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center mx-auto mb-2">
-                <span className="text-primary-foreground font-bold">3</span>
-              </div>
-              <div className="text-sm font-medium">Integration & Testing</div>
-            </div>
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center mx-auto mb-2">
-                <span className="text-primary-foreground font-bold">4</span>
-              </div>
-              <div className="text-sm font-medium">Optimization & Deployment</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    ),
-  },
-  {
-    id: 9,
     title: "Future Work & Conclusions",
     subtitle: "Roadmap for Enhanced Medical AI",
     content: (

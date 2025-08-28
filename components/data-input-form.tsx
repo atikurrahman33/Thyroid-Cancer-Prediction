@@ -197,46 +197,51 @@ export function DataInputForm() {
         </CardContent>
       </Card>
 
-      <Card>
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2">
-            <Activity className="w-5 h-5" />
-            Medical History
-          </CardTitle>
-          <CardDescription>Select all applicable medical conditions and treatments</CardDescription>
-        </CardHeader>
-        <CardContent>
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {[
-              { key: "on_thyroxine", label: "On Thyroxine" },
-              { key: "query_on_thyroxine", label: "Query on Thyroxine" },
-              { key: "on_antithyroid_medication", label: "On Antithyroid Medication" },
-              { key: "sick", label: "Currently Sick" },
-              { key: "pregnant", label: "Pregnant" },
-              { key: "thyroid_surgery", label: "Thyroid Surgery" },
-              { key: "I131_treatment", label: "I131 Treatment" },
-              { key: "query_hypothyroid", label: "Query Hypothyroid" },
-              { key: "query_hyperthyroid", label: "Query Hyperthyroid" },
-              { key: "lithium", label: "On Lithium" },
-              { key: "goitre", label: "Goitre" },
-              { key: "tumor", label: "Tumor" },
-              { key: "hypopituitary", label: "Hypopituitary" },
-              { key: "psych", label: "Psychiatric Condition" },
-            ].map(({ key, label }) => (
-              <div key={key} className="flex items-center space-x-2">
-                <Checkbox
-                  id={key}
-                  checked={patientData[key as keyof PatientData] as boolean}
-                  onCheckedChange={(checked) => handleInputChange(key as keyof PatientData, checked as boolean)}
-                />
-                <Label htmlFor={key} className="text-sm font-normal">
-                  {label}
-                </Label>
-              </div>
-            ))}
-          </div>
-        </CardContent>
-      </Card>
+     <Card>
+      <CardHeader>
+        <CardTitle className="flex items-center gap-2">
+          <Activity className="w-5 h-5" />
+          Medical History
+        </CardTitle>
+        <CardDescription>
+          Select all applicable medical conditions and treatments
+        </CardDescription>
+      </CardHeader>
+      <CardContent>
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {[
+            { key: "on_thyroxine", label: "On Thyroxine" },
+            { key: "query_on_thyroxine", label: "Query on Thyroxine" },
+            { key: "on_antithyroid_medication", label: "On Antithyroid Medication" },
+            { key: "sick", label: "Currently Sick" },
+            { key: "pregnant", label: "Pregnant" },
+            { key: "thyroid_surgery", label: "Thyroid Surgery" },
+            { key: "I131_treatment", label: "I131 Treatment" },
+            { key: "query_hypothyroid", label: "Query Hypothyroid" },
+            { key: "query_hyperthyroid", label: "Query Hyperthyroid" },
+            { key: "lithium", label: "On Lithium" },
+            { key: "goitre", label: "Goitre" },
+            { key: "tumor", label: "Tumor" },
+            { key: "hypopituitary", label: "Hypopituitary" },
+            { key: "psych", label: "Psychiatric Condition" },
+          ].map(({ key, label }) => (
+            <div key={key} className="flex items-center space-x-2">
+              <Checkbox
+                id={key}
+                checked={patientData[key as keyof PatientData] as boolean}
+                onCheckedChange={(checked) =>
+                  handleInputChange(key as keyof PatientData, checked as boolean)
+                }
+                className="border border-gray-400 data-[state=checked]:border-blue-500 data-[state=checked]:bg-blue-500 data-[state=checked]:text-white"
+              />
+              <Label htmlFor={key} className="text-sm font-normal">
+                {label}
+              </Label>
+            </div>
+          ))}
+        </div>
+      </CardContent>
+    </Card>
 
       <Card>
         <CardHeader>
